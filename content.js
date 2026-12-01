@@ -61,6 +61,14 @@ We are just like an unwritten book, where everyone becomes an author when they r
 
 Maybe that is just another shade of human.`
     },
+    {
+      title: "Timeless Beauty..",
+      date: "Dec 2026",
+      text: `I always wondered what timeless beauty meant.
+I didn't understand it until I saw a mother adjusting her baby on her lap just so the child could see the view from the window seat on a train. Until I saw the eyes of a guy, full of love for his best friend, holding onto feelings he could not express. Until I saw my own sister buying everything for me, the smile never leaving her face as she did it all. Until I saw my own tears after achieving success, and my best friend secretly trying to capture my candid sunset moment.
+I think small moments like these teach us the true liveliness of timeless beauty. Sometimes we wonder what beauty really looks like, when at the end of the day, it lives quietly in our everyday experiences. It isn't a rose, and it isn't the moon—maybe we ourselves are the living examples of timeless beauty.
+Yet, we spend our lives looking here and there, trying to be this or that, when it has been inside us all along. We shouldn't spend our lives ignoring these glimpses of timeless beauty, left wondering what it could have been, when a part of it always lies within us.`
+    },
 //     {
 //       title: "The Quiet Between Trains",
 //       date: "Nov 2026",
